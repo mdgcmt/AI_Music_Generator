@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+outputs/
+*.mid
+*.midi
+*.musicxml
+*.wav
